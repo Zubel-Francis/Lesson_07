@@ -6,6 +6,11 @@
 
 body {
     height: 100vh;
+    font-family: 'Outfit';
+    background-image: url(./assets/Background_image.svg);
+    background-size: cover;
+    background-position: center;
+    background-color: #121826;
 }
 
 .author-info {
@@ -17,4 +22,90 @@ body {
 
 .author-info a {
     text-decoration: none;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.Head {
+    margin: 20px;
+    max-width: 500px;
+    text-align: center;
+}
+
+.Head h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #FCEED8;
+}
+
+.Head p {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #9DA3AE;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #212936;
+    width: 300px;
+    height: 450px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.icon {
+    background-color: #FBE5E6;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.card h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #E5E7EB;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #D2D5DA;
+    margin-bottom: 20px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    text-align: center;
 }
