@@ -109,3 +109,34 @@ footer {
     padding: 20px;
     text-align: center;
 }
+
+/* Mobile */
+@media (max-width:412px) {
+    .container {
+        flex-direction: column;
+    }
+
+    footer {
+        position: static;
+        padding: 0;
+    }
+}
+
+@media (max-width: 1024px) {
+    .container {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    footer {
+        position: static;
+    }
+
+    .card {
+        margin-top: 20px;
+    }
+
+    .Head p{
+        margin: 0;
+    }
+}
